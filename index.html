@@ -1,0 +1,454 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#0B1220" />
+
+    <title>SuprMorning — Morning essentials before 7AM</title>
+    <meta
+      name="description"
+      content="SuprMorning delivers morning essentials before 7AM — milk-first grocery delivery built for daily routines."
+    />
+
+    <meta property="og:title" content="SuprMorning — Morning essentials before 7AM" />
+    <meta
+      property="og:description"
+      content="Milk-first grocery delivery that fits your daily routine. Morning essentials delivered before 7AM."
+    />
+    <meta property="og:type" content="website" />
+
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs/%3E%3Crect width='64' height='64' rx='14' fill='%230B1220'/%3E%3Cpath d='M22 44c10 0 20-8 20-20' stroke='%23FFFFFF' stroke-width='6' stroke-linecap='round'/%3E%3Ccircle cx='22' cy='44' r='5' fill='%2322C55E'/%3E%3C/svg%3E" />
+
+    <link rel="stylesheet" href="./styles.css" />
+    <script defer src="./script.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" data-header>
+      <div class="container header-inner">
+        <a class="brand" href="#top" aria-label="SuprMorning home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 64 64" role="img" focusable="false">
+              <rect width="64" height="64" rx="14"></rect>
+              <path d="M22 44c10 0 20-8 20-20" />
+              <circle cx="22" cy="44" r="5" />
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-name">SuprMorning</span>
+            <span class="brand-tag">Before 7AM delivery</span>
+          </span>
+        </a>
+
+        <nav class="nav" aria-label="Primary" data-nav>
+          <button
+            class="nav-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="nav-menu"
+            data-nav-toggle
+          >
+            <span class="sr-only">Open menu</span>
+            <span class="hamburger" aria-hidden="true"></span>
+          </button>
+
+          <div class="nav-menu" id="nav-menu" data-nav-menu>
+            <a class="nav-link" href="#how">How it works</a>
+            <a class="nav-link" href="#why">Why us</a>
+            <a class="nav-link" href="#products">Products</a>
+            <a class="nav-link" href="#faq">FAQs</a>
+            <a class="btn btn-primary nav-cta" href="#download">Download</a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="pill">
+              <span class="dot" aria-hidden="true"></span>
+              Morning essentials, delivered before 7AM
+            </p>
+            <h1>
+              Start every morning right —
+              <span class="gradient-text">milk-first</span> grocery delivery built for daily routines.
+            </h1>
+            <p class="lead">
+              SuprMorning helps you never miss your essentials. Subscribe to items (set quantity once) and wake
+              up to daily delivery at your doorstep — before 7AM — without placing an order every day.
+            </p>
+
+            <div class="cta-row" id="download">
+              <button class="btn btn-primary" type="button" data-store="ios">
+                <span class="btn-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" role="img" focusable="false">
+                    <path
+                      d="M16.4 2.2c.1 1.1-.3 2.2-1 3.1-.8.9-2 1.6-3.1 1.5-.2-1.2.3-2.3 1-3.1.7-.9 2-1.6 3.1-1.5Z"
+                    />
+                    <path
+                      d="M20.5 17.2c-.5 1.2-.7 1.7-1.4 2.8-1 1.6-2.3 3.6-4 3.6-1.5 0-1.9-1-3.8-1s-2.4 1-3.8 1c-1.7 0-3-1.8-4-3.4-2.8-4.2-3.1-9.1-1.3-11.9C3.5 6.8 5.4 5.6 7.3 5.6c1.5 0 2.7 1 3.8 1 1.1 0 2.7-1.2 4.5-1 1 .1 3 .4 4.3 2.4-3.8 2.1-3.2 7.4.6 9.2Z"
+                    />
+                  </svg>
+                </span>
+                iOS (Coming soon)
+              </button>
+              <button class="btn btn-secondary" type="button" data-store="android">
+                <span class="btn-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" role="img" focusable="false">
+                    <path
+                      d="M7.3 5.2 5.9 2.8a.7.7 0 0 1 1.2-.7l1.4 2.4a8 8 0 0 1 6.9 0l1.4-2.4a.7.7 0 1 1 1.2.7l-1.4 2.4A7.6 7.6 0 0 1 20 11H4a7.6 7.6 0 0 1 3.3-5.8ZM8 9.2a.9.9 0 1 0 0-1.8.9.9 0 0 0 0 1.8Zm8 0a.9.9 0 1 0 0-1.8.9.9 0 0 0 0 1.8Z"
+                    />
+                    <path
+                      d="M4 12h16v6.2c0 1.6-1.3 2.8-2.8 2.8H6.8C5.3 21 4 19.8 4 18.2V12Zm4.3 1.6c.4 0 .7.3.7.7v4.2a.7.7 0 0 1-1.4 0v-4.2c0-.4.3-.7.7-.7Zm7.4 0c.4 0 .7.3.7.7v4.2a.7.7 0 0 1-1.4 0v-4.2c0-.4.3-.7.7-.7Z"
+                    />
+                  </svg>
+                </span>
+                Android (Coming soon)
+              </button>
+            </div>
+            <p class="helper">
+              Store links are placeholders. When your apps go live, paste the App Store / Play Store URLs in
+              <code>script.js</code>.
+            </p>
+
+            <div class="hero-proof" aria-label="Key highlights">
+              <div class="proof-item">
+                <span class="proof-kicker">Delivery time</span>
+                <span class="proof-value">Before 7AM</span>
+              </div>
+              <div class="proof-item">
+                <span class="proof-kicker">Category focus</span>
+                <span class="proof-value">Milk + essentials</span>
+              </div>
+              <div class="proof-item">
+                <span class="proof-kicker">Use case</span>
+                <span class="proof-value">Daily routines</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-card" aria-label="Sample morning basket">
+            <div class="card">
+              <img
+                class="hero-illustration"
+                src="./assets/hero-morning-delivery.svg"
+                alt="Illustration of sunrise and morning delivery"
+                loading="eager"
+              />
+              <div class="card-top">
+                <div class="card-badge">Your 6:45AM delivery</div>
+                <div class="card-title">Morning basket</div>
+                <p class="card-subtitle">Milk-first essentials for your day</p>
+              </div>
+              <ul class="basket" aria-label="Basket items">
+                <li class="basket-item">
+                  <span class="basket-dot" aria-hidden="true"></span>
+                  <span class="basket-name">Fresh Milk</span>
+                  <span class="basket-meta">Daily</span>
+                </li>
+                <li class="basket-item">
+                  <span class="basket-dot" aria-hidden="true"></span>
+                  <span class="basket-name">Bread</span>
+                  <span class="basket-meta">2–3x / week</span>
+                </li>
+                <li class="basket-item">
+                  <span class="basket-dot" aria-hidden="true"></span>
+                  <span class="basket-name">Eggs</span>
+                  <span class="basket-meta">Weekly</span>
+                </li>
+                <li class="basket-item">
+                  <span class="basket-dot" aria-hidden="true"></span>
+                  <span class="basket-name">Fruits</span>
+                  <span class="basket-meta">Alternate</span>
+                </li>
+                <li class="basket-item">
+                  <span class="basket-dot" aria-hidden="true"></span>
+                  <span class="basket-name">Staples</span>
+                  <span class="basket-meta">As needed</span>
+                </li>
+              </ul>
+              <div class="card-bottom">
+                <div class="card-note">
+                  <span class="spark" aria-hidden="true"></span>
+                  Set once. Delivered before you wake.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="value-strip" aria-label="Key benefits">
+        <div class="container value-grid">
+          <div class="value-card">
+            <div class="value-icon" aria-hidden="true">⏱</div>
+            <div class="value-title">Before 7AM promise</div>
+            <div class="value-text">Designed for mornings. Get essentials early, reliably.</div>
+          </div>
+          <div class="value-card">
+            <div class="value-icon" aria-hidden="true">🧺</div>
+            <div class="value-title">Daily essentials</div>
+            <div class="value-text">From bread and eggs to fruits and groceries — all in one place.</div>
+          </div>
+          <div class="value-card">
+            <div class="value-icon" aria-hidden="true">🔁</div>
+            <div class="value-title">Subscription delivery</div>
+            <div class="value-text">
+              Select an item, subscribe with quantity, and we deliver every morning automatically.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="how">
+        <div class="container">
+          <div class="section-head">
+            <h2>How it works</h2>
+            <p>Simple steps that fit your life — your essentials arrive before 7AM.</p>
+          </div>
+
+          <ol class="steps">
+            <li class="step">
+              <div class="step-num" aria-hidden="true">1</div>
+              <div class="step-body">
+                <div class="step-title">Choose essentials</div>
+                <div class="step-text">Start with milk, then add groceries you need for the week.</div>
+                <img
+                  class="step-illustration"
+                  src="./assets/icon-groceries.svg"
+                  alt=""
+                  aria-hidden="true"
+                  loading="lazy"
+                />
+              </div>
+            </li>
+            <li class="step">
+              <div class="step-num" aria-hidden="true">2</div>
+              <div class="step-body">
+                <div class="step-title">Subscribe with quantity</div>
+                <div class="step-text">
+                  Choose items like milk and set your quantity — we’ll deliver every morning without daily
+                  ordering.
+                </div>
+                <img
+                  class="step-illustration"
+                  src="./assets/icon-subscription.svg"
+                  alt=""
+                  aria-hidden="true"
+                  loading="lazy"
+                />
+              </div>
+            </li>
+            <li class="step">
+              <div class="step-num" aria-hidden="true">3</div>
+              <div class="step-body">
+                <div class="step-title">Wake up to a delivery</div>
+                <div class="step-text">Your order arrives at your doorstep before 7AM — ready for your day.</div>
+                <img
+                  class="step-illustration"
+                  src="./assets/icon-milk.svg"
+                  alt=""
+                  aria-hidden="true"
+                  loading="lazy"
+                />
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="products">
+        <div class="container">
+          <div class="section-head">
+            <h2>Products</h2>
+            <p>
+              We offer all types of groceries — with a strong focus on milk to win trust and build long-term
+              routines.
+            </p>
+          </div>
+
+          <div class="product-grid" role="list">
+            <div class="product-card" role="listitem">
+              <img class="product-icon" src="./assets/icon-milk.svg" alt="" aria-hidden="true" loading="lazy" />
+              <div class="product-title">Milk</div>
+              <p class="product-text">Fresh milk delivered early — the most important daily essential.</p>
+              <div class="chips" aria-label="Examples">
+                <span class="chip">Toned</span>
+                <span class="chip">Full cream</span>
+                <span class="chip">Low fat</span>
+              </div>
+            </div>
+            <div class="product-card" role="listitem">
+              <img
+                class="product-icon"
+                src="./assets/icon-groceries.svg"
+                alt=""
+                aria-hidden="true"
+                loading="lazy"
+              />
+              <div class="product-title">Breakfast staples</div>
+              <p class="product-text">Everything you want in the kitchen before the day begins.</p>
+              <div class="chips" aria-label="Examples">
+                <span class="chip">Bread</span>
+                <span class="chip">Eggs</span>
+                <span class="chip">Butter</span>
+              </div>
+            </div>
+            <div class="product-card" role="listitem">
+              <img
+                class="product-icon"
+                src="./assets/icon-subscription.svg"
+                alt=""
+                aria-hidden="true"
+                loading="lazy"
+              />
+              <div class="product-title">Fruits &amp; daily needs</div>
+              <p class="product-text">Light, fresh picks for your morning routine.</p>
+              <div class="chips" aria-label="Examples">
+                <span class="chip">Bananas</span>
+                <span class="chip">Apples</span>
+                <span class="chip">Seasonal</span>
+              </div>
+            </div>
+            <div class="product-card" role="listitem">
+              <img
+                class="product-icon"
+                src="./assets/icon-groceries.svg"
+                alt=""
+                aria-hidden="true"
+                loading="lazy"
+              />
+              <div class="product-title">Groceries</div>
+              <p class="product-text">Stocks for the week — ordered once, delivered as you prefer.</p>
+              <div class="chips" aria-label="Examples">
+                <span class="chip">Atta</span>
+                <span class="chip">Rice</span>
+                <span class="chip">Pulses</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="why">
+        <div class="container">
+          <div class="section-head">
+            <h2>Why SuprMorning</h2>
+            <p>We’re built around one thing: making mornings effortless for you.</p>
+          </div>
+
+          <div class="feature-grid">
+            <article class="feature">
+              <h3>Made for mornings</h3>
+              <p>Our operations are aligned to deliver before 7AM so your day starts smoothly.</p>
+            </article>
+            <article class="feature">
+              <h3>Milk-first trust</h3>
+              <p>We focus heavily on milk quality and reliability — the foundation for everyday customers.</p>
+            </article>
+            <article class="feature">
+              <h3>Everything in one app</h3>
+              <p>Once you trust the daily essentials, you can move more of your grocery list into one place.</p>
+            </article>
+            <article class="feature">
+              <h3>Simple repeat ordering</h3>
+              <p>
+                Subscribe once with quantity. We deliver every morning automatically — and you can adjust
+                anytime.
+              </p>
+            </article>
+          </div>
+
+          <div class="banner">
+            <div class="banner-copy">
+              <div class="banner-title">Ready to try SuprMorning?</div>
+              <div class="banner-text">Download links will be added here when the apps go live.</div>
+            </div>
+            <div class="banner-actions">
+              <a class="btn btn-primary" href="#download">Download</a>
+              <a class="btn btn-ghost" href="#faq">View FAQs</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="faq">
+        <div class="container">
+          <div class="section-head">
+            <h2>FAQs</h2>
+            <p>Quick answers about delivery before 7AM, coverage, and how routines work.</p>
+          </div>
+
+          <div class="faq-grid">
+            <details class="faq" open>
+              <summary>What time do you deliver?</summary>
+              <div class="faq-body">
+                We’re focused on delivering morning essentials <strong>before 7AM</strong>, so you wake up to
+                your essentials already at your doorstep.
+              </div>
+            </details>
+            <details class="faq">
+              <summary>What products do you offer?</summary>
+              <div class="faq-body">
+                We offer groceries across categories, with a strong focus on <strong>milk</strong> and other
+                daily essentials like bread, eggs, fruits, and staples.
+              </div>
+            </details>
+            <details class="faq">
+              <summary>Do you offer subscription-based delivery?</summary>
+              <div class="faq-body">
+                Yes. Select an item, choose your quantity, and subscribe — we’ll deliver it every morning before
+                7AM without you placing an order each day. You can change quantity anytime.
+              </div>
+            </details>
+            <details class="faq">
+              <summary>Where is SuprMorning available?</summary>
+              <div class="faq-body">
+                Service areas depend on operations. Add your coverage details here once finalized (city/locality
+                list).
+              </div>
+            </details>
+            <details class="faq">
+              <summary>How do I contact support?</summary>
+              <div class="faq-body">
+                Add your support email/phone here when ready. For now, this is a placeholder.
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div class="footer-left">
+          <div class="footer-brand">
+            <span class="brand-name">SuprMorning</span>
+            <span class="footer-dot" aria-hidden="true"></span>
+            <span class="footer-tag">Morning essentials before 7AM</span>
+          </div>
+          <p class="footer-text">
+            Informational website. Replace placeholders with real store links and contact details when ready.
+          </p>
+        </div>
+        <div class="footer-right" aria-label="Footer links">
+          <a class="footer-link" href="#how">How it works</a>
+          <a class="footer-link" href="#products">Products</a>
+          <a class="footer-link" href="#faq">FAQs</a>
+          <a class="footer-link" href="#" data-legal="privacy">Privacy (placeholder)</a>
+          <a class="footer-link" href="#" data-legal="terms">Terms (placeholder)</a>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <small>© <span data-year></span> SuprMorning. All rights reserved.</small>
+      </div>
+    </footer>
+
+    <div class="toast" role="status" aria-live="polite" aria-atomic="true" hidden data-toast></div>
+  </body>
+</html>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" fill="none">
+  <defs>
+    <linearGradient id="g1" x1="70" y1="50" x2="860" y2="620" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#38BDF8" stop-opacity=".85"/>
+      <stop offset=".5" stop-color="#22C55E" stop-opacity=".70"/>
+      <stop offset="1" stop-color="#0EA5E9" stop-opacity=".40"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="220" y1="140" x2="720" y2="520" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF" stop-opacity=".95"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity=".55"/>
+    </linearGradient>
+    <filter id="blur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+
+  <!-- soft background blobs -->
+  <path d="M140 390c20-180 210-310 420-280 150 22 280 150 280 300 0 160-140 260-330 260-200 0-410-80-370-280Z" fill="url(#g1)" opacity=".45"/>
+  <circle cx="210" cy="220" r="120" fill="#38BDF8" opacity=".22" filter="url(#blur)"/>
+  <circle cx="720" cy="220" r="140" fill="#22C55E" opacity=".20" filter="url(#blur)"/>
+
+  <!-- sunrise -->
+  <g opacity=".95">
+    <circle cx="480" cy="270" r="84" fill="url(#g2)" opacity=".35"/>
+    <circle cx="480" cy="270" r="60" fill="#FFFFFF" opacity=".28"/>
+    <path d="M340 330c44-68 98-102 140-102s96 34 140 102" stroke="#FFFFFF" stroke-opacity=".35" stroke-width="10" stroke-linecap="round"/>
+  </g>
+
+  <!-- platform -->
+  <path d="M190 498c110 74 218 108 322 108 104 0 208-34 312-108" stroke="#FFFFFF" stroke-opacity=".22" stroke-width="16" stroke-linecap="round"/>
+
+  <!-- delivery bag -->
+  <g>
+    <path d="M560 260c0-46-36-84-80-84s-80 38-80 84" stroke="#FFFFFF" stroke-opacity=".55" stroke-width="14" stroke-linecap="round"/>
+    <path d="M356 278c8-18 26-30 46-30h156c20 0 38 12 46 30l44 100c6 14 8 30 4 44l-22 84c-6 22-26 38-50 38H392c-24 0-44-16-50-38l-22-84c-4-14-2-30 4-44l32-70Z" fill="#FFFFFF" fill-opacity=".12" stroke="#FFFFFF" stroke-opacity=".35" stroke-width="8"/>
+    <path d="M425 354c18 14 38 21 60 21s42-7 60-21" stroke="#22C55E" stroke-opacity=".85" stroke-width="10" stroke-linecap="round"/>
+  </g>
+
+  <!-- milk bottle -->
+  <g transform="translate(255 300)">
+    <path d="M98 18c0 14-12 28-12 40v10c0 10 6 18 6 28v120c0 24-20 44-44 44s-44-20-44-44V96c0-10 6-18 6-28V58C10 46-2 32-2 18 18 6 38 0 48 0s30 6 50 18Z" fill="#FFFFFF" fill-opacity=".14" stroke="#FFFFFF" stroke-opacity=".35" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M20 128c16-10 56-10 72 0" stroke="#38BDF8" stroke-opacity=".7" stroke-width="8" stroke-linecap="round"/>
+  </g>
+
+  <!-- 7AM badge -->
+  <g transform="translate(690 410)">
+    <circle cx="78" cy="78" r="70" fill="#0B1220" fill-opacity=".35" stroke="#FFFFFF" stroke-opacity=".30" stroke-width="6"/>
+    <path d="M78 38v42l28 16" stroke="#FFFFFF" stroke-opacity=".65" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="78" y="132" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system" font-size="26" font-weight="800" fill="#FFFFFF" fill-opacity=".85">7AM</text>
+  </g>
+</svg>
